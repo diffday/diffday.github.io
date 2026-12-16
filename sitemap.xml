@@ -2,6 +2,15 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   
   <url>
+    <loc>https://blog.diffday.com/%E6%B2%A1%E8%B5%B0%E8%BF%87%E7%9A%84%E8%B7%AF%E5%BC%80%E6%BB%A1%E9%B2%9C%E8%8A%B1.html</loc>
+    
+    <lastmod>2026-12-16</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
     <loc>https://blog.diffday.com/PRC%E7%9A%84%E9%81%93%E8%B7%AF.html</loc>
     
     <lastmod>2026-12-16</lastmod>
@@ -1776,15 +1785,6 @@
   
   <url>
     <loc>https://blog.diffday.com/%E6%B2%B9%E8%85%BB%E7%9A%84%E5%91%A8%E8%91%A3.html</loc>
-    
-    <lastmod>2026-05-25</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>https://blog.diffday.com/%E6%B2%A1%E8%B5%B0%E8%BF%87%E7%9A%84%E8%B7%AF%E5%BC%80%E6%BB%A1%E9%B2%9C%E8%8A%B1.html</loc>
     
     <lastmod>2026-05-25</lastmod>
     
